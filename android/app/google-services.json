@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562579204852",
+    "project_id": "graindryer-mobile",
+    "storage_bucket": "graindryer-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562579204852:android:dc5a85c56807e1601acca1",
+        "android_client_info": {
+          "package_name": "com.example.graindryer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHjWuALJwIS0Wg2lkROM2vnTWJhbYLY2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
