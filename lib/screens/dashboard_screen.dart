@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
-import 'package:google_fonts/google_fonts.dart';
+import 'package:google_fonts/google_fonts.dart' hide Config;
 import 'package:iconify_flutter/iconify_flutter.dart';
 import 'package:iconify_flutter/icons/material_symbols.dart';
 import 'package:fl_chart/fl_chart.dart';
@@ -106,9 +106,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
     _pusher = PusherClient(
       "app-key-12345",
       PusherOptions(
-        host: "192.168.1.111",
-        wsPort: 8080,
-        wssPort: 8080,
+        host: "10.0.141.185",
+        wsPort: 6001,
+        wssPort: 6001,
         encrypted: false,
         auth: PusherAuth(
           "${Config.baseUrl}/api/broadcasting/auth",

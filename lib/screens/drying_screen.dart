@@ -283,9 +283,9 @@ class _DryingScreenState extends State<DryingScreen> {
     _pusher = PusherClient(
       "app-key-12345",
       PusherOptions(
-        host: "192.168.1.111",
-        wsPort: 8080,
-        wssPort: 8080,
+        host: "10.0.141.185",
+        wsPort: 6001,
+        wssPort: 6001,
         encrypted: false,
         auth: PusherAuth(
           "${Config.baseUrl}/api/broadcasting/auth",
@@ -395,10 +395,15 @@ class _DryingScreenState extends State<DryingScreen> {
     });
 
     try {
+      final token = await ApiService.getToken();
       final response = await http
           .post(
             Uri.parse('${Config.baseUrl}/api/prediction/stop'),
-            headers: {'Content-Type': 'application/json'},
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json',
+              'Authorization': 'Bearer $token',
+            },
             body: jsonEncode({'process_id': currentProcessId}),
           )
           .timeout(const Duration(seconds: 8));
